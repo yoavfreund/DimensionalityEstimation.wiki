@@ -10,6 +10,8 @@ To create a Spark Cluster on AWS I use the scripts created by Julaiti Alafat, wh
 
 You will need AWS credentials to create a cluster.
 
+Julaiti's scripts are based on the spark script: ec2/spark-ec2, which gives another way to start a cluster.
+
 I (YF) have been having trouble loading the pkl files into a cluster, even if the cluster memory is 300GB and even if I
 set the persistence level to MEMORY_AND_DISK.  I am currently stuck at this problem
 
